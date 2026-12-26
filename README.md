@@ -40,7 +40,7 @@ Pushing to `main` runs `.github/workflows/deploy.yml`, which uses the shared [Wa
 1. `deploy-pnpm-vite.yml` builds `frontend/` and rsyncs `dist/` to `$SSH_DEPLOY_DIR/booklet` on the VPS.
 2. `deploy-caddy-site.yml` installs `Caddyfile` as `/etc/caddy/sites/booklet.conf` and reloads Caddy.
 
-Live at https://booklet.w-ilyas.site and https://booklet.w-ilyas.ink.
+Live at https://booklet.w-ilyas.ink, on the VPS `free-arm`. `SSH_DEPLOY_DIR` is `/var/www`.
 
 Required repo secrets: `SSH_HOST`, `SSH_USER`, `SSH_KEY`, `SSH_DEPLOY_DIR` (see `ignored/secrets.env.example` in the workflows repo).
 
